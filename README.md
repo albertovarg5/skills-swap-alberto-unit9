@@ -14,16 +14,16 @@ https://github.com/RizeComputerScience/COMPSIX-skill-swap-backend
 3. Create a .env file containing:
 
    DB_STORAGE=./database.sqlite
-   PORT=3001
+   PORT=3000
 
 4. Run npm run setup.
 5. Run npm start.
 
-API: http://localhost:3001/api/skills
+API: http://localhost:3000/api/skills
 
 ## Frontend
 
-Open index.html using VS Code Live Server.
+Open index.html using VS Code Live Server (or any static server). There is no build step; the page calls the API at http://localhost:3000/api (set in api-service.js).
 
 Keep the backend running while using the frontend.
 
